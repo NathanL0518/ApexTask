@@ -48,7 +48,7 @@ You'll see all five sample tasks drain in priority order, then watch a low-prior
 mvn test
 ```
 
-Nine tests cover priority ordering, FIFO behaviour, blocking, concurrent producers and consumers, starvation promotion, and edge cases like null or blank task IDs.
+Tests cover priority ordering, FIFO tie-breaking, starvation promotion (including the priority ceiling), blocking takes, shutdown, and rejection of null or blank task ids.
 
 ---
 
